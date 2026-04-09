@@ -55,7 +55,7 @@ ion-icon {
 }
 
 .nav-bar {
-    position: fixed;
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
@@ -577,9 +577,9 @@ ion-icon {
 
 /* CONTACT SECTION */
 .contact-card {
-    background-color: #0b1b73;
     padding: 50px 25px;
     border-radius: 20px;
+    background-color: #353a5c;
 }
 
 .contact-card .card-subtitle {
